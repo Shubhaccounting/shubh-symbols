@@ -1,0 +1,3 @@
+SHA256 hash of U:\Accounting_Tool\shubh_installer_wt\_installer_build\output\ShubhAccounting_Setup_1.0.0.exe:
+7f3c097f462c67d8dd66bf47a47482b79ee9b4af488b58400716f9be6b61e52a
+CertUtil: -hashfile command completed successfully.
